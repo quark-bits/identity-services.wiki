@@ -30,6 +30,7 @@ SpringBoot has rich integration support with various components like ORMs, Secur
 2. Data Validation is currently Broken.-> Bean/Entity validation annotations not working. TODO
 3. Password Encryption to be more stronger -> Add Random SALT and store.
 4. Cover more test-cases.
+5. Include Logging.
 
 ## Improvements to extend to Full-Blown Services
 1. Include NFR testing.
